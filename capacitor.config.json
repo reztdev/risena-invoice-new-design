@@ -1,0 +1,11 @@
+{
+  "appId": "com.risena.generateinvoice",
+  "appName": "Risena Generate Invoice",
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon",
+      "iconColor": "#2B5CE6"
+    }
+  }
+}
